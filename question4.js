@@ -8,16 +8,15 @@ const post = {
     "Which package? "
   ],
 
-  // method — increases likes by 1
+ 
   addLike() {
     this.likes++;
   },
 };
 
-// call addLike()
-post.addLike();  // likes is now 143
 
-// object destructuring
+post.addLike();  
+
+
 const { username, caption } = post;
-console.log(username);  // "alex_codes"
-console.log(caption);   // "Just shipped my first npm package! 🚀"
+console.log(username);  

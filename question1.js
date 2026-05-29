@@ -1,23 +1,26 @@
-const score = 85;
+const score = 95;
+let grade;
 
 // Determine grade using switch statement
 switch (true) {
   case score >= 90 && score <= 100:
-    console.log("Grade: A");
+    grade = "A";
     break;
-  case score >= 80:
-    console.log("Grade: B");
+  case score >= 80 && score <= 89:
+    grade = "B";
     break;
-  case score >= 70:
-    console.log("Grade: C");
+  case score >= 70 && score <= 79:
+    grade = "C";
     break;
-  case score >= 60:
-    console.log("Grade: D");
+  case score >= 60 && score <= 69:
+    grade = "D";
     break;
   default:
-    console.log("Grade: F");
+    grade = "F";
 }
 
-// Check pass/fail using a ternary operator
+console.log(`Grade: ${grade}`);
+
+
 const result = score >= 60 ? "Passed " : "Failed ";
 console.log(`Result: ${result}`);
